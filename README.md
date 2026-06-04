@@ -22,13 +22,11 @@ name      : Minchae
 handle    : mcmcjangn
 location  : Seoul, KR 🇰🇷
 status    : University student — still learning, still shipping
-current   : Deep in Unreal Engine 5
-goal      : Land a game dev role overseas someday
+goal      : Land as dev role overseas someday
 ```
 
 > I don't specialize in one thing — I build across game servers, web backends,
 > and game clients. Every project teaches me something new.
-> Right now? It's all about UE5.
 
 ---
 
@@ -38,7 +36,7 @@ goal      : Land a game dev role overseas someday
 2023.03 – 2024.03  ●  President @ ICON (university dev club)
 2024.03 – 2024.06  ●  Built a game from scratch using C++ · Visual Studio
 2024               ●  UMC 6th — Server Development track
-2025 – present     ●  Studying Unreal Engine 5 (ongoing)
+2025 – present     ●  Studying
 ```
 
 ### 🟡 2023.03 – 2024.03 &nbsp;·&nbsp; President @ ICON
@@ -69,13 +67,6 @@ Worked in a cross-functional team through full deployment of a real service.
 `server` `backend` `team project` `deployment`
 
 ---
-
-### 🟢 2025 – Present &nbsp;·&nbsp; Unreal Engine 5 &nbsp;● *now*
-
-Currently going deep on UE5 Blueprint Visual Scripting and 3D pipelines.  
-Working on a spline-based aircraft movement system with smooth arc-length parameterization.
-
-`UE5` `Blender` `Blueprint` `C++` `game client`
 
 
 ## `$ ls tech/`
