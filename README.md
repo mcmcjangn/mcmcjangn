@@ -1,19 +1,4 @@
-<div align="center">
 
-```
-███╗   ███╗██╗███╗   ██╗ ██████╗██╗  ██╗ █████╗ ███████╗
-████╗ ████║██║████╗  ██║██╔════╝██║  ██║██╔══██╗██╔════╝
-██╔████╔██║██║██╔██╗ ██║██║     ███████║███████║█████╗  
-██║╚██╔╝██║██║██║╚██╗██║██║     ██╔══██║██╔══██║██╔══╝  
-██║ ╚═╝ ██║██║██║ ╚████║╚██████╗██║  ██║██║  ██║███████╗
-╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
-```
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=39D353&center=true&vCenter=true&width=520&lines=Still+learning.+Always+building.;Game+Dev+%7C+Server+%7C+Web+%7C+UE5;Looking+for+opportunities+overseas+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-</div>
-
----
 
 ## `$ whoami`
 
