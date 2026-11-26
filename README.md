@@ -1,85 +1,34 @@
+# Hi, I'm Minchae 👋
 
+Computer Engineering student at The Catholic University of Korea (graduating Feb 2027).
+I build backend services and like finding how things fail — then writing tests that prove they don't.
 
-## `$ whoami`
+## Projects
 
-```yaml
-name      : Minchae
-handle    : mcmcjangn
-location  : Seoul, KR 🇰🇷
-status    : University student — still learning, still shipping
-goal      : Land as dev role overseas someday
-```
+- **[Style Translator](https://github.com/Styletranslator/Style-translator)** — LLM text style conversion service
+  FastAPI · Redis · pytest · GitHub Actions — tests & CI, Redis timeout and fail-open design
+- **[DevCrew](https://github.com/DevCrew-proj/DevCrew-server)** — team-matching service backend
+  Spring Boot · JPA — team domain APIs · Demo Day Excellence Award
+- **[Folktale](https://github.com/mcmcjangn/old-crop)** — 2D defense game
+  C++ · SDL2 — Stage 1 movement and input · Top Excellence Award, Digital Content Innovation Festival
+- **[sticky-notes-mac](https://github.com/mcmcjangn/sticky-notes-mac)** — macOS menu bar notes app
+  SwiftUI · AppKit — built with an AI coding agent
 
-> I don't specialize in one thing — I build across game servers, web backends,
-> and game clients. Every project teaches me something new.
+## Timeline
 
----
+| When | What |
+| --- | --- |
+| 2026.09 – now | Style Translator |
+| 2025.09 – 2026.02 | Exchange student, Ca' Foscari University of Venice 🇮🇹 |
+| 2024.03 – 2024.08 | DevCrew — extracurricular dev club project |
+| 2024.05 – 2024.06 | Folktale — game programming course |
+| 2023.03 – 2024.03 | President, ICON — C/Python mentor–mentee study group (department club) |
 
-## `$ git log --oneline --timeline`
+## Tech
 
-```
-2023.03 – 2024.03  ●  President @ ICON (university dev club)
-2024.03 – 2024.06  ●  Built a game from scratch using C++ · Visual Studio
-2024               ●  UMC 6th — Server Development track
-2025 – present     ●  Studying
-```
+Python · Java · C/C++ · FastAPI · Spring Boot · JPA · Redis · SQL · pytest · JUnit 5 · GitHub Actions
+Also: Unreal Engine 5 · OpenGL
 
-### 🟡 2023.03 – 2024.03 &nbsp;·&nbsp; President @ ICON
+## Contact
 
-Led a university developer community as club president.  
-Organized study sessions, managed members, and set the direction for team projects.
-
-`leadership` `community` `planning`
-
----
-
-### 🟠 2024.03 – 2024.06 &nbsp;·&nbsp; Game Development in C++
-
-Designed and implemented a game from the ground up using C++ in Visual Studio.  
-Covered core systems: game loop, collision detection, state management, and input handling.
-
-`C++` `Visual Studio` `game dev` `systems programming`
-
----
-
-### 🔵 2024 &nbsp;·&nbsp; UMC 6th — Server Development
-
-Participated in UMC (University MakeUs Challenge) 6th cohort as a server developer.  
-Worked in a cross-functional team through full deployment of a real service.
-
-🔗 [PM Day Project — Notion](https://imminent-mail-488.notion.site/PM-Day-faab0c35544d42dfbf9bc562977b8c8b)
-
-`server` `backend` `team project` `deployment`
-
----
-
-
-## `$ ls tech/`
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Game Dev**
-
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-
-**Backend / Server**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-
----
-
-</div>
+jminchae03@gmail.com · [velog.io/@minchhae](https://velog.io/@minchhae) (Korean dev diary)
